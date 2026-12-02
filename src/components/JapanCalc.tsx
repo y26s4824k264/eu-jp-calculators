@@ -161,7 +161,7 @@ export function JapanCalc() {
                   type="number"
                   min={0}
                   max={50_000_000}
-                  step={50_000}
+                  step={10_000}
                   value={exemptSupplierExpensesInclTax}
                   onChange={(e) => setExemptSupplierExpensesInclTax(Number(e.target.value) || 0)}
                 />
@@ -220,7 +220,7 @@ export function JapanCalc() {
                     type="number"
                     min={0}
                     max={3_000_000}
-                    step={50_000}
+                    step={10_000}
                     value={socialInsuranceAnnual}
                     onChange={(e) => setSocialInsuranceAnnual(Number(e.target.value) || 0)}
                   />
@@ -351,7 +351,7 @@ export function JapanCalc() {
                     type="number"
                     min={100}
                     max={500_000}
-                    step={100}
+                    step={10}
                     value={sellingPriceJpy}
                     onChange={(e) => setSellingPriceJpy(Number(e.target.value) || 0)}
                   />
@@ -431,9 +431,9 @@ export function JapanCalc() {
                   <input
                     id="fba-units"
                     type="number"
-                    min={1}
+                    min={0}
                     max={50_000}
-                    step={10}
+                    step={1}
                     value={monthlyUnits}
                     onChange={(e) => setMonthlyUnits(Number(e.target.value) || 0)}
                   />
