@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://y26s4824k264.github.io/eu-jp-calculators/sitemap.xml
