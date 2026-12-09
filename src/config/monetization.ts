@@ -7,7 +7,10 @@ export interface PartnerCard {
   description: string;
   cta: string;
   url: string;
+  sponsored?: boolean;
 }
+
+const SURFSHARK_CJ_URL = 'https://www.kqzyfj.com/click-101948434-15438547';
 
 /**
  * Affiliate & Cross-Product Monetization Config
@@ -36,13 +39,14 @@ export const PARTNER_CARDS: Record<Locale, PartnerCard[]> = {
       url: 'https://apify.com/eurocompliance_dev/eu-einvoice-validator-generator',
     },
     {
-      id: 'de-jira',
-      badge: 'Jira Cloud · Zero Egress',
-      title: 'Excel X-Ray & Formula Auditor für Jira',
+      id: 'de-surfshark',
+      badge: 'Partnerlink · Remote-Schutz',
+      title: 'Surfshark VPN für Remote-Arbeit & Reisen',
       description:
-        'Prüft Excel-Kalkulationen direkt in Jira-Tickets auf #DIV/0!, Zirkelbezüge, versteckte Blätter und IBANs — ohne Datenexport.',
-      cta: 'Mehr erfahren →',
-      url: 'https://y26s4824k264.github.io/excel-xray-jira/',
+        'Schützen Sie Online-Banking, Buchhaltung und Kundenverbindungen im Hotel- oder Café-WLAN auf unbegrenzt vielen Geräten. (Anzeige / Affiliate-Link)',
+      cta: 'Surfshark ansehen →',
+      url: SURFSHARK_CJ_URL,
+      sponsored: true,
     },
   ],
   fr: [
@@ -65,13 +69,14 @@ export const PARTNER_CARDS: Record<Locale, PartnerCard[]> = {
       url: 'https://apify.com/eurocompliance_dev/eu-tenders-fr-companies',
     },
     {
-      id: 'fr-jira',
-      badge: 'Jira Cloud · Runs on Atlassian',
-      title: 'Excel X-Ray & Formula Auditor pour Jira',
+      id: 'fr-surfshark',
+      badge: 'Lien partenaire · Sécurité',
+      title: 'Surfshark VPN pour freelances & déplacements',
       description:
-        'Auditez automatiquement vos budgets Excel (.xlsx/.xlsm) joints aux tickets Jira : erreurs de formules, onglets masqués et IBAN.',
-      cta: 'Découvrir l’application →',
-      url: 'https://y26s4824k264.github.io/excel-xray-jira/',
+        'Sécurisez vos accès URSSAF, banque pro et comptes clients sur les Wi-Fi publics, sur un nombre illimité d’appareils. (Lien affilié)',
+      cta: 'Découvrir Surfshark →',
+      url: SURFSHARK_CJ_URL,
+      sponsored: true,
     },
   ],
   ja: [
@@ -85,13 +90,14 @@ export const PARTNER_CARDS: Record<Locale, PartnerCard[]> = {
       url: 'https://y26s4824k264.github.io/excel-xray-jira/',
     },
     {
-      id: 'ja-eu-invoice',
-      badge: '欧州取引・越境EC向け',
-      title: '欧州電子インボイス（XRechnung / Factur-X）検証ツール',
+      id: 'ja-surfshark',
+      badge: 'PR・提携パートナー',
+      title: 'Surfshark VPN（リモートワーク・海外出張向け）',
       description:
-        'ドイツ・フランス・ポーランドのB2B取引先へ発行する欧州規格 EN 16931 インボイス XML をブラウザ完結で検証・作成。',
-      cta: 'EuroInvoiceCheck を開く →',
-      url: 'https://y26s4824k264.github.io/euro-invoice-check/?lang=en',
+        'カフェやホテルの公衆Wi-Fiでのネットバンキング・経理・越境EC管理画面へのアクセスを保護。台数無制限で利用可能。（広告・アフィリエイトリンク）',
+      cta: 'Surfshark を見る →',
+      url: SURFSHARK_CJ_URL,
+      sponsored: true,
     },
     {
       id: 'ja-apify',

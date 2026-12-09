@@ -170,7 +170,7 @@ export function App() {
                   className="partner-cta"
                   href={card.url}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel={card.sponsored ? 'sponsored noopener noreferrer' : 'noopener noreferrer'}
                 >
                   {card.cta}
                 </a>
