@@ -10,13 +10,45 @@
       content="Native 2026–2027 calculators: Germany Freelancer Stundensatz &amp; Abfindungsrechner (§ 34 EStG), France Micro-Entrepreneur (URSSAF 25,6 %) vs Portage Salarial, and Japan Invoice System 2割特例→新3割特例・簡易課税 &amp; Amazon FBA simulator. 100% browser-local."
     />
     <link rel="canonical" href="https://y26s4824k264.github.io/eu-jp-calculators/" />
-    <link rel="alternate" hreflang="de" href="https://y26s4824k264.github.io/eu-jp-calculators/?lang=de" />
-    <link rel="alternate" hreflang="fr" href="https://y26s4824k264.github.io/eu-jp-calculators/?lang=fr" />
-    <link rel="alternate" hreflang="ja" href="https://y26s4824k264.github.io/eu-jp-calculators/?lang=ja" />
+    <link rel="alternate" hreflang="de" href="https://y26s4824k264.github.io/eu-jp-calculators/de/" />
+    <link rel="alternate" hreflang="fr" href="https://y26s4824k264.github.io/eu-jp-calculators/fr/" />
+    <link rel="alternate" hreflang="ja" href="https://y26s4824k264.github.io/eu-jp-calculators/ja/" />
     <link rel="alternate" hreflang="x-default" href="https://y26s4824k264.github.io/eu-jp-calculators/" />
+    <script>
+      (function () {
+        var q = new URLSearchParams(window.location.search).get('lang');
+        if (q === 'de' || q === 'fr' || q === 'ja') {
+          var link = document.querySelector('link[rel="canonical"]');
+          if (link) link.setAttribute('href', 'https://y26s4824k264.github.io/eu-jp-calculators/' + q + '/');
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "EuroCompliance DE / FR / JP Tax & Freelance Calculators 2026–2027",
+        "url": "https://y26s4824k264.github.io/eu-jp-calculators/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web Browser",
+        "inLanguage": ["de", "fr", "ja"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "description": "100% browser-local 2026–2027 calculators for Germany Freelancer Stundensatz & Abfindung (§ 32a / § 34 EStG), France Micro-Entrepreneur URSSAF vs Portage Salarial, and Japan Invoice System & Amazon FBA."
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main style="max-width:860px;margin:2rem auto;padding:0 1.25rem;font-family:system-ui,sans-serif">
+        <h1>DE / FR / JP Tax &amp; Freelance Calculators 2026–2027</h1>
+        <p>100% browser-local native calculators with zero data upload: German Freelancer Stundensatz &amp; Abfindungsrechner (§ 32a / § 34 EStG), French Micro-Entrepreneur URSSAF vs Portage Salarial, and Japan Qualified Invoice System (2割特例→新3割特例・簡易課税) &amp; Amazon FBA simulator.</p>
+        <nav>
+          <a href="https://y26s4824k264.github.io/eu-jp-calculators/de/">DE · Deutsch</a> ·
+          <a href="https://y26s4824k264.github.io/eu-jp-calculators/fr/">FR · Français</a> ·
+          <a href="https://y26s4824k264.github.io/eu-jp-calculators/ja/">JA · 日本語</a>
+        </nav>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

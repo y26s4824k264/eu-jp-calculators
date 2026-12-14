@@ -27,7 +27,7 @@ export const PARTNER_CARDS: Record<Locale, PartnerCard[]> = {
       description:
         'Ab 2027 gelten strenge E-Rechnungspflichten für B2B-Umsätze. Prüfen & erstellen Sie EN-16931-konforme Rechnungen 100 % lokal im Browser.',
       cta: 'EuroInvoiceCheck öffnen →',
-      url: 'https://y26s4824k264.github.io/euro-invoice-check/?lang=de',
+      url: 'https://y26s4824k264.github.io/euro-invoice-check/de/',
     },
     {
       id: 'de-api',
@@ -57,7 +57,7 @@ export const PARTNER_CARDS: Record<Locale, PartnerCard[]> = {
       description:
         'Anticipez la facturation électronique obligatoire : validez et générez vos factures Factur-X / CII 100 % localement sans envoyer vos fichiers.',
       cta: 'Ouvrir EuroInvoiceCheck →',
-      url: 'https://y26s4824k264.github.io/euro-invoice-check/?lang=fr',
+      url: 'https://y26s4824k264.github.io/euro-invoice-check/fr/',
     },
     {
       id: 'fr-sirene',

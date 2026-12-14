@@ -57,6 +57,11 @@ const LOCALE_META: Record<
 
 function readInitialLocale(): Locale {
   if (typeof window === 'undefined') return 'de';
+  const pathMatch = window.location.pathname.match(/\/(de|fr|ja)(?:\/|$)/i);
+  if (pathMatch) {
+    const seg = pathMatch[1].toLowerCase();
+    if (seg === 'de' || seg === 'fr' || seg === 'ja') return seg;
+  }
   const param = new URLSearchParams(window.location.search).get('lang')?.toLowerCase();
   if (param === 'de' || param === 'fr' || param === 'ja') return param;
   const navLang = navigator.language.toLowerCase();
@@ -76,6 +81,16 @@ export function App() {
     if (descEl) {
       descEl.setAttribute('content', meta.description);
     }
+    const canonEl = document.querySelector('link[rel="canonical"]');
+    if (canonEl) {
+      const hasLocalizedPath = /\/(de|fr|ja)(?:\/|$)/i.test(window.location.pathname);
+      const hasLangParam = new URLSearchParams(window.location.search).has('lang');
+      const targetHref =
+        hasLocalizedPath || hasLangParam
+          ? `https://y26s4824k264.github.io/eu-jp-calculators/${locale}/`
+          : 'https://y26s4824k264.github.io/eu-jp-calculators/';
+      canonEl.setAttribute('href', targetHref);
+    }
   }, [locale]);
 
   useEffect(() => {
@@ -87,7 +102,12 @@ export function App() {
   const switchLocale = (next: Locale) => {
     setLocale(next);
     const url = new URL(window.location.href);
-    url.searchParams.set('lang', next);
+    if (url.pathname.startsWith('/eu-jp-calculators')) {
+      url.pathname = `/eu-jp-calculators/${next}/`;
+      url.searchParams.delete('lang');
+    } else {
+      url.searchParams.set('lang', next);
+    }
     window.history.replaceState({}, '', url.toString());
   };
 
